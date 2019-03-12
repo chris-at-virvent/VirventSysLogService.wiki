@@ -1,5 +1,5 @@
 Welcome to the VirventSysLogService wiki!
 
-* Installation [Installation]
+* Installation [Installation|Installation]
 * Configuration
 * Roadmap
